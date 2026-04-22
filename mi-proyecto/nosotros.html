@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiénes Somos · 🐾 Latidos & Huellas</title> <!-- ✅ CORREGIDO: faltaba el <title> -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- ═══ BOTÓN MODO OSCURO ═══ -->
+<button class="btn-tema" id="btnTema" onclick="toggleTema()" title="Cambiar tema">🌙</button>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="logo-anillo">
+    <img src="img/logo.png" alt="Logo">
+  </div>
+  <h4>Cuidado Profesional Con Amor desde el Primer día</h4>
+</header>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-links">
+      <a href="index.html">🏠 Inicio</a>
+      <a href="nosotros.html" class="activo">🐾 Quiénes Somos</a>
+      <a href="servicios.html">🩺 Servicios</a>
+      <a href="productos.html">🛍️ Productos</a>
+      <a href="pqrs.html">📋 PQRS</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ QUIÉNES SOMOS ═══ -->
+<section class="seccion">
+
+  <span class="sec-etiqueta">Quiénes somos</span>
+
+  <h2 class="sec-titulo">🐾 Latidos & Huellas 🐾</h2>
+
+  <p class="sec-subtitulo">
+    Somos un centro veterinario creado para mejorar la vida de las mascotas.
+    Trabajamos cada día con amor, ética y compromiso, brindando atención especializada
+    para que tu compañero peludo reciba lo mejor.
+  </p>
+
+  <!-- ═══ HISTORIA ═══ -->
+  <h3 style="color: var(--azul); font-weight: 800; margin-bottom: 10px;">
+    Nuestra historia
+  </h3>
+
+  <p style="color: var(--texto-med); line-height: 1.7;">
+    Nacimos con el propósito de ofrecer atención veterinaria de calidad en la región,
+    cuidando la salud y bienestar de cada mascota con dedicación y amor.
+  </p>
+
+  <!-- ⭐ VALORES -->
+  <div class="valores-lista" style="margin-top: 20px;">
+    <span class="valor-tag">❤️ Amor por los animales</span>
+    <span class="valor-tag">🤝 Compromiso</span>
+    <span class="valor-tag">🔬 Profesionalismo</span>
+    <span class="valor-tag">🌿 Responsabilidad</span>
+    <span class="valor-tag">🐾 Respeto</span>
+    <span class="valor-tag">⭐ Excelencia</span>
+  </div>
+
+</section>
+
+<!-- ═══ MISIÓN / VISIÓN / COMPROMISO ═══ -->
+<section class="seccion">
+
+  <span class="sec-etiqueta">Nuestro propósito</span>
+
+  <h2 class="sec-titulo">Lo que nos mueve cada día</h2>
+
+  <div class="mision-grid">
+
+    <div class="mision-card animar">
+      <h4>🎯 Misión</h4>
+      <p>
+        Brindar atención veterinaria de calidad con amor y responsabilidad,
+        garantizando el bienestar de cada mascota que atendemos.
+      </p>
+    </div>
+
+    <div class="mision-card animar">
+      <h4>🌟 Visión</h4>
+      <p>
+        Ser el centro veterinario más reconocido de la región Caribe colombiana
+        por nuestra excelencia y compromiso.
+      </p>
+    </div>
+
+    <div class="mision-card animar">
+      <h4>💡 Compromiso</h4>
+      <p>
+        Trabajamos con ética, respeto y dedicación para ofrecer siempre la mejor atención.
+      </p>
+    </div>
+
+  </div>
+
+</section> <!-- ✅ CORREGIDO: eliminados </div> y </section> huérfanos que estaban aquí -->
+
+<!-- ═══ EQUIPO ═══ -->
+<section class="seccion">
+
+  <span class="sec-etiqueta">Nuestro equipo</span>
+  <h2 class="sec-titulo">Profesionales con vocación</h2>
+
+  <p class="sec-subtitulo">
+    Contamos con especialistas preparados para cuidar la salud y bienestar de tu mascota.
+  </p>
+
+  <div class="grid-cards">
+
+    <div class="card animar">
+      <div class="card-icono">👩‍⚕️</div>
+      <h3>Medicina Veterinaria</h3>
+      <p>Diagnóstico y tratamiento de enfermedades en pequeñas especies.</p>
+    </div>
+
+    <div class="card animar">
+      <div class="card-icono">🧑‍⚕️</div>
+      <h3>Nutrición Animal</h3>
+      <p>Planes de alimentación personalizados para cada tipo de mascota.</p>
+    </div>
+
+    <div class="card animar">
+      <div class="card-icono">✂️</div>
+      <h3>Estética Canina</h3>
+      <p>Cuidado estético, baño y cortes profesionales para perros y gatos.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="divisor"></div>
+
+<!-- ═══ CTA ═══ -->
+<div class="seccion" style="text-align:center">
+  <div class="sec-etiqueta">¿Listo para comenzar?</div>
+  <h2 class="sec-titulo">Tu mascota nos espera 🐶</h2>
+  <p class="sec-subtitulo" style="margin:0 auto 30px">
+    Agenda una cita hoy mismo o visítanos en Calle 64 #26-149, Valledupar.
+  </p>
+  <a href="servicios.html" class="btn-wa" style="display:inline-flex;width:auto;padding:14px 32px">
+    🩺 Ver servicios y agendar
+  </a>
+</div>
+
+<!-- ═══ FLOAT + FOOTER ═══ -->
+<a href="https://wa.me/573206659609" target="_blank" class="wa-float">💬</a>
+
+<footer>
+  <p>© 2026 <strong>Latidos &amp; Huellas</strong> · Todos los derechos reservados</p> <!-- ✅ CORREGIDO: & → &amp; -->
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
